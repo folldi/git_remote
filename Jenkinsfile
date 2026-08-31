@@ -12,7 +12,6 @@ pipeline {
         stage('Stage 1') {
             steps {
                 echo 'Hello world!'
-                git clone 'https://github.com/folldi/git_remote.git/'
             }
         }
         stage('Test') {
