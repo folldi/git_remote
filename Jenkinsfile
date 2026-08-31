@@ -12,16 +12,16 @@ pipeline {
         stage('Stage 1') {
             steps {
                 echo 'Hello world!'
-                git clone ${GIT_URL} .
+                git clone ${GIT_URL}
             }
         }
         stage('Test') {
             steps{
-                echo "Stage = Test!"
+                echo 'Stage = Test!'
             }
             post {
                 always {
-                    echo "Test = OK!"
+                    echo 'Test = OK!'
                 }
             }
         }
